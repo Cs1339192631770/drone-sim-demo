@@ -9,10 +9,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;700&display=swap" rel="stylesheet">
   <meta name="claude:search" content="A browser quadcopter flight simulator set on a detailed 3D campus and city district. Fly with keyboard, gamepad or on-screen sticks, switch cameras and flight modes, tune the drone physics and controllers, and record or replay flights. Dark sky-and-grass 3D view with a minimap and telemetry overlay; also known as a drone sim or UAV trainer.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛸</text></svg>" />
-  <script type="module" crossorigin src="./assets/main-DAwCUi6Z.js"></script>
+  <script type="module" crossorigin src="./assets/main-DKsf0NfJ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/remoteLink-C9t5WPOL.js">
+  <link rel="modulepreload" crossorigin href="./assets/droneView-B-oF_9Zy.js">
   <link rel="stylesheet" crossorigin href="./assets/remoteLink-BsBtKFeE.css">
-  <link rel="stylesheet" crossorigin href="./assets/main-CYvOIZMI.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-DjcS-Pki.css">
 </head>
 <body>
 <div id="app">
@@ -31,6 +32,7 @@
     <button id="btn-cam" class="ib" title="切換相機（C）"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></svg><span class="ib-l" id="lbl-cam"></span></button>
     <button id="btn-time" class="ib" title="時間與光影"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><span class="ib-l" id="lbl-time"></span></button>
     <button id="btn-rec" class="ib" title="記錄飛行資料（L）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5" class="fill"/></svg></button>
+    <button id="btn-data" class="ib" title="遙測數據視窗（T）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19.5h17"/><path d="M5 15l4-5 3.5 3 6.5-8"/><circle cx="19" cy="5" r="1.2" class="fill"/></svg></button>
     <button id="btn-remote" class="ib" title="用手機當遙控器"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg></button>
     <button id="btn-touch" class="ib" title="螢幕搖桿"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><circle cx="8" cy="12.5" r="2.2"/><circle cx="16" cy="12.5" r="2.2"/></svg></button>
     <button id="btn-full" class="ib" title="全螢幕"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
@@ -57,7 +59,7 @@
   </div>
   <div id="panel" class="hidden">
     <div id="panel-tabs"></div>
-    <div id="panel-body"></div>
+    <div id="panel-main"><div id="panel-head"></div><div id="panel-body"></div></div>
     <button id="panel-close" title="關閉">✕</button>
   </div>
   <div id="touchTx" class="hidden"></div>
