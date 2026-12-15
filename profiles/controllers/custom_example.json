@@ -1,0 +1,7 @@
+{
+  "id": "custom_example",
+  "name": "自訂控制器範例（JavaScript）",
+  "type": "custom",
+  "code": "// s: {p:[x,y,z], v:[vx,vy,vz], eul:[phi,theta,psi], w:[wx,wy,wz]}\n// ref: {mode, att:[phi_d,theta_d,psi_d], rate:[p,q,r], z, thrust}\n// P: 機體參數 (m, g, J:[Jxx,Jyy,Jzz], L, CT, CM, Om_max ...)\n// mem: 可存積分值的物件；h: {clamp, wrapPi, cross, eulerRates}\n// 回傳 [fT, tau_x, tau_y, tau_z]\nconst J = P.J, e = [ref.att[0]-s.eul[0], ref.att[1]-s.eul[1], h.wrapPi(ref.att[2]-s.eul[2])];\nconst Katt = [7,7,3], Kp = [0.3,0.3,0.25];\nlet tau;\nif (ref.mode === 'acro') tau = [0,1,2].map(i => Kp[i]*(ref.rate[i]-s.w[i]));\nelse tau = [0,1,2].map(i => Kp[i]*(Katt[i]*e[i]-s.w[i]));\nlet fT = ref.thrust;\nif (ref.mode === 'althold') { mem.iz = (mem.iz||0) + (ref.z-s.p[2])*dt; fT = P.m*(P.g + 4*(ref.z-s.p[2]) - 3*s.v[2] + 1*mem.iz); }\nreturn [fT, tau[0], tau[1], tau[2]];",
+  "notes": "把自己的控制律寫成 JavaScript 函式本體，回傳 [fT, τx, τy, τz]。輸出一樣會經過 allocation 與轉速限制。"
+}

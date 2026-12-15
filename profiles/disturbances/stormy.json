@@ -1,0 +1,4 @@
+{ "id": "stormy", "name": "強風陣風", "items": {
+  "wind": { "enabled": true, "speed": 7, "dirDeg": 20, "vertical": 0 },
+  "gust": { "enabled": true, "amplitude": 6, "duration": 2.5, "period": 9, "dirDeg": 60 },
+  "turbulence": { "enabled": true, "sigma": 2, "length": 60 } } }

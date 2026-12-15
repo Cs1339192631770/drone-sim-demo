@@ -1,0 +1,3 @@
+{ "id": "breezy", "name": "微風 + 亂流", "items": {
+  "wind": { "enabled": true, "speed": 3, "dirDeg": 45, "vertical": 0 },
+  "turbulence": { "enabled": true, "sigma": 0.8, "length": 40 } } }

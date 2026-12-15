@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#0e1217" />
+<title>無人機飛行模擬器｜中正大學 / 台北</title>
+  <meta name="claude:search" content="A browser quadcopter flight simulator set on a detailed 3D campus and city district. Fly with keyboard, gamepad or on-screen sticks, switch cameras and flight modes, tune the drone physics and controllers, and record or replay flights. Dark sky-and-grass 3D view with a minimap and telemetry overlay; also known as a drone sim or UAV trainer.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛸</text></svg>" />
+  <script type="module" crossorigin src="./assets/main-D09CRLEs.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/remoteLink-iUqsp9Rm.js">
+  <link rel="stylesheet" crossorigin href="./assets/remoteLink-BsBtKFeE.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-BjPInMI7.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="view"></canvas>
+  <div id="hud">
+    <div id="hud-tl">
+      <div id="hud-badges"></div>
+      <div id="hud-info"></div>
+    </div>
+    <canvas id="minimap" width="200" height="200" title="點一下放大/縮小"></canvas>
+    <div id="hud-bl"></div>
+    <div id="hud-br"></div>
+    <div id="hud-center"></div>
+    <canvas id="horizon" width="140" height="140"></canvas>
+  </div>
+  <div id="topbar">
+    <button id="btn-menu" class="tb" title="選單">☰<span class="tl"> 選單</span></button>
+    <select id="sel-site" title="場景"></select>
+    <select id="sel-spawn" title="起飛點"></select>
+    <select id="sel-mode" title="飛行模式"></select>
+    <select id="sel-cam" title="相機"></select>
+    <button id="btn-rec" class="tb" title="記錄飛行資料 (L)">⏺<span class="tl"> 記錄</span></button>
+    <button id="btn-remote" class="tb" title="用手機當遙控器">📱<span class="tl"> 手機遙控</span></button>
+    <button id="btn-touch" class="tb" title="螢幕搖桿">🎮<span class="tl"> 觸控搖桿</span></button>
+    <button id="btn-help" class="tb" title="說明 (H)">？</button>
+  </div>
+  <div id="panel" class="hidden">
+    <div id="panel-tabs"></div>
+    <div id="panel-body"></div>
+    <button id="panel-close" title="關閉">✕</button>
+  </div>
+  <div id="touchTx" class="hidden"></div>
+  <div id="toast"></div>
+  <div id="loading"><div class="ld-box"><div class="ld-title">無人機飛行模擬器</div><div id="ld-msg">載入中…</div><div class="ld-bar"><div id="ld-fill"></div></div></div></div>
+</div>
+</body>
+</html>

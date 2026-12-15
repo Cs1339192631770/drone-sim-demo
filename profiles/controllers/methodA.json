@@ -1,0 +1,14 @@
+{
+  "id": "methodA",
+  "name": "方法 A：P rate + P attitude",
+  "type": "A",
+  "design": {
+    "roll":  { "zeta": 0.7, "wn": 14 },
+    "pitch": { "zeta": 0.7, "wn": 14 },
+    "yaw":   { "zeta": 0.8, "wn": 6 },
+    "alt":   { "zeta": 0.8, "wn": 3 }
+  },
+  "limits": { "rateDeg": [360, 360, 200], "vz": 4, "int": 2 },
+  "acro": { "zeta": 0.7, "wn": 30 },
+  "notes": "PDF 式 (4.8)：Kp = 2ζωn·J，Kφ = ωn/(2ζ)。高度：Kp,z = 2ζωn·m，Kz = ωn/(2ζ)。可在 gains 欄位直接覆寫增益，例如 \"gains\": {\"Katt\":[8,8,4], \"Kp\":[0.15,0.15,0.1], \"Ki\":[0,0,0], \"Kz\":1.5, \"Kpz\":4, \"Kiz\":0}。"
+}

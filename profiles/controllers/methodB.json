@@ -1,0 +1,14 @@
+{
+  "id": "methodB",
+  "name": "方法 B：PI rate + P attitude",
+  "type": "B",
+  "design": {
+    "roll":  { "zeta": 0.7, "wn": 30, "Katt": 7 },
+    "pitch": { "zeta": 0.7, "wn": 30, "Katt": 7 },
+    "yaw":   { "zeta": 0.8, "wn": 12, "Katt": 3 },
+    "alt":   { "zeta": 0.8, "wn": 5, "Kz": 1.6 }
+  },
+  "limits": { "rateDeg": [360, 360, 200], "vz": 4, "int": 2 },
+  "acro": { "zeta": 0.7, "wn": 30 },
+  "notes": "PDF 式 (4.14)：Kp = 2ζωn·J，Ki = ωn²·J；外迴路 Kφ 建議 ≈ ωn/5（式 4.21 後的經驗法則）。ζ ≥ 0.5 時對任何 Kφ>0 都穩定（式 4.18）。"
+}

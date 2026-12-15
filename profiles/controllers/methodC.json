@@ -1,0 +1,36 @@
+{
+  "id": "methodC",
+  "name": "方法 C：Feedback linearization + PID",
+  "type": "C",
+  "design": {
+    "roll": {
+      "zeta": 0.9,
+      "wn": 10,
+      "p": 10
+    },
+    "pitch": {
+      "zeta": 0.9,
+      "wn": 10,
+      "p": 10
+    },
+    "yaw": {
+      "zeta": 0.9,
+      "wn": 5,
+      "p": 6
+    },
+    "alt": {
+      "zeta": 0.9,
+      "wn": 3,
+      "p": 4
+    }
+  },
+  "cmin": 0.5,
+  "limits": {
+    "int": 0.5
+  },
+  "acro": {
+    "zeta": 0.7,
+    "wn": 30
+  },
+  "notes": "PDF 式 (4.34)：KD = 2ζωn + p，KP = ωn² + 2ζωn·p，KI = ωn²·p。姿態力矩 τ = J(Tv + Ṫ Θ̇) + ω×Jω；推力 fT = m(g+vz)/max(cθcφ, cmin)。"
+}

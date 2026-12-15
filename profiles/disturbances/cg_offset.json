@@ -1,0 +1,3 @@
+{ "id": "cg_offset", "name": "重心偏移 + 酬載（比較方法 A/B）", "items": {
+  "torqueBias": { "enabled": true, "tx": 0.03, "ty": -0.02, "tz": 0 },
+  "payload": { "enabled": true, "mass": 0.25, "ox": 0.04, "oy": 0, "oz": -0.05 } } }

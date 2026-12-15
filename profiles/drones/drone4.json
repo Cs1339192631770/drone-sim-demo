@@ -1,0 +1,55 @@
+{
+  "id": "drone4",
+  "name": "DRONE4（ISC Lab，7 吋 X 型）",
+  "model": {
+    "url": "models/drone4_lo.glb",
+    "urlLow": "models/drone4_lo.glb",
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotorBones": [
+      "Bone_Rotor1",
+      "Bone_Rotor4",
+      "Bone_Rotor2",
+      "Bone_Rotor3"
+    ],
+    "rotorSpin": [
+      -1,
+      1,
+      -1,
+      1
+    ]
+  },
+  "params": {
+    "m": 1.0,
+    "g": 9.81,
+    "Jxx": 0.0075,
+    "Jyy": 0.0075,
+    "Jzz": 0.013,
+    "L": 0.128,
+    "CT": 3.5e-06,
+    "CM": 5.25e-08,
+    "Om_max": 2000,
+    "Om_min": 0,
+    "motorTau": 0,
+    "drag": [
+      0.3,
+      0.3,
+      0.45
+    ],
+    "angDrag": 0.0005
+  },
+  "collision": {
+    "radius": 0.24,
+    "legHeight": 0.075
+  },
+  "notes": "L = 0.128 m 由 STL 量得（馬達軸位於 (±128, ±128) mm，槳半徑約 88 mm）。m、J、CT、CM、Om_max 是 PDF 中尚未填值（NaN）的參數，這裡先放 7 吋四軸的合理估計值，請換成實測 / datasheet 值。旋翼編號照 PDF：1 前左、2 後左、3 後右、4 前右；rotorBones 是對應到 GLB 的骨架名稱。drag、angDrag 是額外的空氣阻力（PDF 模型沒有，設 0 即與 PDF 完全相同）；motorTau>0 會加入馬達一階延遲。"
+}
