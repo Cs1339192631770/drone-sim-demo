@@ -1,9 +1,44 @@
 {
-  "drones": ["drones/drone4.json"],
-  "controllers": ["controllers/methodB.json", "controllers/methodA.json", "controllers/methodC.json", "controllers/custom_example.json"],
-  "disturbances": ["disturbances/none.json", "disturbances/breezy.json", "disturbances/stormy.json", "disturbances/cg_offset.json"],
+  "drones": [
+    "drones/drone4.json"
+  ],
+  "controllers": [
+    "controllers/methodB.json",
+    "controllers/methodA.json",
+    "controllers/methodC.json",
+    "controllers/custom_example.json"
+  ],
+  "disturbances": [
+    "disturbances/none.json",
+    "disturbances/breezy.json",
+    "disturbances/stormy.json",
+    "disturbances/cg_offset.json"
+  ],
   "sites": [
-    { "id": "ccu", "name": "國立中正大學（嘉義民雄）", "path": "sites/ccu/" },
-    { "id": "tpe", "name": "台北市信義區（台北 101）", "path": "sites/tpe/" }
+    {
+      "id": "ccu",
+      "name": "國立中正大學（嘉義民雄）",
+      "path": "sites/ccu/"
+    },
+    {
+      "id": "tpe",
+      "name": "台北市信義區（台北 101）",
+      "path": "sites/tpe/"
+    },
+    {
+      "id": "tnn",
+      "name": "台南市中西區（赤崁樓）",
+      "path": "sites/tnn/"
+    },
+    {
+      "id": "cyi",
+      "name": "嘉義市（中央噴水池）",
+      "path": "sites/cyi/"
+    },
+    {
+      "id": "mx",
+      "name": "嘉義縣民雄鄉（民雄車站）",
+      "path": "sites/mx/"
+    }
   ]
 }
