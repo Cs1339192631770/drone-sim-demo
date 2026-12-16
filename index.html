@@ -9,11 +9,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;700&display=swap" rel="stylesheet">
   <meta name="claude:search" content="A browser quadcopter flight simulator set on a detailed 3D campus and city district. Fly with keyboard, gamepad or on-screen sticks, switch cameras and flight modes, tune the drone physics and controllers, and record or replay flights. Dark sky-and-grass 3D view with a minimap and telemetry overlay; also known as a drone sim or UAV trainer.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛸</text></svg>" />
-  <script type="module" crossorigin src="./assets/main-DvzIQnqs.js"></script>
+  <script type="module" crossorigin src="./assets/main-CZlO0PGo.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/remoteLink-C9t5WPOL.js">
-  <link rel="modulepreload" crossorigin href="./assets/droneView-D16lDb39.js">
+  <link rel="modulepreload" crossorigin href="./assets/droneView-VCn-WshG.js">
   <link rel="stylesheet" crossorigin href="./assets/remoteLink-BsBtKFeE.css">
-  <link rel="stylesheet" crossorigin href="./assets/main-CTmMlqrS.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-Q0KQJBwt.css">
 </head>
 <body>
 <div id="app">
@@ -56,6 +56,9 @@
     </div>
     <div class="seg" id="time-speed"><button data-s="0">時間停止</button><button data-s="60">慢慢流動</button><button data-s="600">快速流動</button></div>
     <label class="chk"><input type="checkbox" id="time-real"> 跟現在的真實時間同步</label>
+    <div class="pop-t" style="margin-top:14px">天空</div>
+    <div id="sky-info" class="wx-info"></div>
+    <label class="chk"><input type="checkbox" id="sky-lines"> 顯示星座連線與星名</label>
     <div class="pop-t" style="margin-top:14px">天氣</div>
     <div class="seg" id="wx-mode"><button data-w="live">即時天氣</button><button data-w="clear">晴</button><button data-w="cloudy">多雲</button><button data-w="overcast">陰</button><button data-w="rain">雨</button><button data-w="fog">霧</button></div>
     <div id="wx-info" class="wx-info"></div>
