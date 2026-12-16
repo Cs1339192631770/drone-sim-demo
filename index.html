@@ -9,11 +9,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;700&display=swap" rel="stylesheet">
   <meta name="claude:search" content="A browser quadcopter flight simulator set on a detailed 3D campus and city district. Fly with keyboard, gamepad or on-screen sticks, switch cameras and flight modes, tune the drone physics and controllers, and record or replay flights. Dark sky-and-grass 3D view with a minimap and telemetry overlay; also known as a drone sim or UAV trainer.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛸</text></svg>" />
-  <script type="module" crossorigin src="./assets/main-CYxFW53m.js"></script>
+  <script type="module" crossorigin src="./assets/main-DEsyGWAa.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/remoteLink-C9t5WPOL.js">
-  <link rel="modulepreload" crossorigin href="./assets/droneView-CFmVAARo.js">
+  <link rel="modulepreload" crossorigin href="./assets/droneView-D16lDb39.js">
   <link rel="stylesheet" crossorigin href="./assets/remoteLink-BsBtKFeE.css">
-  <link rel="stylesheet" crossorigin href="./assets/main-B6K7sK-R.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-CTmMlqrS.css">
 </head>
 <body>
 <div id="app">
@@ -30,7 +30,7 @@
   <div id="topbar">
     <button id="btn-loc" class="ib" title="地點與起飛點"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span class="ib-l" id="lbl-loc"></span></button>
     <button id="btn-cam" class="ib" title="切換相機（C）"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></svg><span class="ib-l" id="lbl-cam"></span></button>
-    <button id="btn-time" class="ib" title="時間與光影"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><span class="ib-l" id="lbl-time"></span></button>
+    <button id="btn-time" class="ib" title="時間與光影"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><span class="ib-l" id="lbl-time"></span><span class="ib-l" id="lbl-wx"></span></button>
     <button id="btn-rec" class="ib" title="記錄飛行資料（L）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5" class="fill"/></svg></button>
     <button id="btn-data" class="ib" title="遙測數據視窗（T）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19.5h17"/><path d="M5 15l4-5 3.5 3 6.5-8"/><circle cx="19" cy="5" r="1.2" class="fill"/></svg></button>
     <button id="btn-remote" class="ib" title="用手機當遙控器"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg></button>
@@ -56,6 +56,10 @@
     </div>
     <div class="seg" id="time-speed"><button data-s="0">時間停止</button><button data-s="60">慢慢流動</button><button data-s="600">快速流動</button></div>
     <label class="chk"><input type="checkbox" id="time-real"> 跟現在的真實時間同步</label>
+    <div class="pop-t" style="margin-top:14px">天氣</div>
+    <div class="seg" id="wx-mode"><button data-w="live">即時天氣</button><button data-w="clear">晴</button><button data-w="cloudy">多雲</button><button data-w="overcast">陰</button><button data-w="rain">雨</button><button data-w="fog">霧</button></div>
+    <div id="wx-info" class="wx-info"></div>
+    <label class="chk"><input type="checkbox" id="wx-wind"> 把即時風（含陣風）加進飛行模擬</label>
   </div>
   <div id="panel" class="hidden">
     <div id="panel-tabs"></div>
