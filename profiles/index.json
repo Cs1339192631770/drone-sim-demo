@@ -39,6 +39,16 @@
       "id": "mx",
       "name": "嘉義縣民雄鄉（民雄車站）",
       "path": "sites/mx/"
+    },
+    {
+      "id": "tyo",
+      "name": "日本東京・新宿（都廳）",
+      "path": "sites/tyo/"
+    },
+    {
+      "id": "osa",
+      "name": "日本大阪・大阪城",
+      "path": "sites/osa/"
     }
   ]
 }
