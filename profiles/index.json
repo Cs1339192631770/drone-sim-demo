@@ -49,6 +49,11 @@
       "id": "osa",
       "name": "日本大阪・大阪城",
       "path": "sites/osa/"
+    },
+    {
+      "id": "kyo",
+      "name": "日本京都・東山（清水寺・八坂神社・祇園）",
+      "path": "sites/kyo/"
     }
   ]
 }
